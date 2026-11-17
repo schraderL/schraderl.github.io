@@ -79,6 +79,11 @@ We primarily focus on ants, with some projects on honey bees and parasitoid wasp
 <div class="news-feed">
 
 <div class="news-item">
+ <span class="news-date">17.11.2026</span>
+ <p> Simo's paper on the extreme recombination rate in *Pogonomyrmex californicus* harvester ants is out in Heredity! [14.73 cM/Mb?? Are you kidding me??](https://doi.org/10.1038/s41437-026-00901-1) </p>
+</div>
+
+<div class="news-item">
  <span class="news-date">24.09.2026</span>
  <p> Our lab's paper on TEs in ant genome evolution is out in Science Advances! Read it here: https://doi.org/10.1126/sciadv.aee0306. This paper has contributions by all current and former PhD students and is a really fascinating story. It includes dinosaurs! (or rather their extinction...) 🦖 </p>
 </div>
