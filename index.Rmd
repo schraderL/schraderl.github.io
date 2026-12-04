@@ -80,6 +80,12 @@ We primarily focus on ants, with some projects on honey bees and parasitoid wasp
 
 <div class="news-item">
  <span class="news-date">17.11.2026</span>
+ <p> Janina defended her PhD thesis with a well-deserved *summa cum laude*, with Jürgen Gadau and Corrie Moreau on her committee.
+ 🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉 </p>
+</div>
+
+<div class="news-item">
+ <span class="news-date">17.11.2026</span>
  <p> Simo's paper on the extreme recombination rate in *Pogonomyrmex californicus* harvester ants is out in Heredity! [14.73 cM/Mb?? Are you kidding me??](https://doi.org/10.1038/s41437-026-00901-1) </p>
 </div>
 

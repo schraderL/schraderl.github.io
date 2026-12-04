@@ -400,9 +400,15 @@ div.publication {
 
 div.press {
     border-radius: 25px;
-    background-color:#000000; 
-    color:#FFFFFF; 
+    background-color: #f8f9fa;
+    color: #000000;
+    border: 2px solid #3498db;
     font-size: 16px;
+}
+
+div.press a,
+div.press a:hover {
+    color: #000000;
 }
 
 div.latest {
